@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueBus - Online Bus & Train Booking</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="finalbg.png">
+
+  <!-- Font Awesome (optional for account/help icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="left-section">
+      <div class="logo">
+        <img src="finalbg.png" alt="BlueBus Logo">
+      </div>
+
+      <nav class="nav-links">
+        <a href="Index.html">
+          <img src="bus-removebg-preview.png" alt="Bus Icon">
+          Bus Tickets
+        </a>
+        <a href="Train.html">
+          <img src="train-removebg-preview.png" alt="Train Icon">
+          Train Tickets
+        </a>
+      </nav>
+    </div>
+
+        <div class="menu">
+      <a href="booking.html"><i class="fa-solid fa-ticket"></i> Bookings</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+      <a href="#" id="accountBtn">
+      <i class="fa-solid fa-user"></i> Accoun</a>
+
+
+
+      <!-- 🌐 Language Dropdown -->
+      <div class="dropdown">
+        <button class="dropbtn"><i class="fa-solid fa-globe"></i> Language ▾</button>
+        <div class="dropdown-content">
+          <a href="Index.html" onclick="changeLanguage('en')">English</a>
+          <a href="tamil.html" onclick="changeLanguage('ta')">தமிழ்</a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Banner Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Book Your Journey With Ease</h1>
+      <p>Bus and Train tickets made simple, fast, and reliable.</p>
+
+      <div class="search-box">
+        <select>
+          <option value="">From City</option>
+          <option>Chennai</option>
+          <option>Bangalore</option>
+          <option>Hyderabad</option>
+          <option>Mumbai</option>
+        </select>
+
+        <select>
+          <option value="">To City</option>
+          <option>Chennai</option>
+          <option>Bangalore</option>
+          <option>Hyderabad</option>
+          <option>Mumbai</option>
+        </select>
+
+        <input type="date">
+        <!-- Booking for Women -->
+<div class="women-booking">
+  <i class="fa-solid fa-person-dress"></i>
+  <span class="label-text">Booking for women</span>
+  <label class="switch">
+    <input type="checkbox" id="womenOnly">
+    <span class="slider"></span>
+  </label>
+  <a href="#" class="know-more">Know more</a>
+</div>
+        <a href="search.html">
+        <button>Search</button>
+        </a>
+      </div>
+      
+    </div>
+  </section>
+  <section class="bus-festival">
+  <div class="festival-header">
+    <img src="single_bus-removebg-preview.png" alt="bus Icon" class="train-icon">
+    <div>
+      <h2>Book Bus for festivals</h2>
+      <p>Book now to get confirmed ticket</p>
+    </div>
+  </div>
+
+  <div class="festival-box">
+  <p>Get ₹100 off using code <strong class="green">FESTIVE</strong></p>
+
+  <div class="month-select">
+    <div class="month-card dec active">
+      <h4>Dec</h4>
+      <p>Christmas Day</p>
+    </div>
+    <div class="month-card jan">
+      <h4>Jan</h4>
+      <p>New Year</p>
+    </div>
+  </div>
+
+  <button class="book-now"><i class="fa-solid fa-train"></i> Book Buses now</button>
+  <p class="partner">Authorised IRCTC partner</p>
+</div>
+
+</section>
+
+<!-- Green Info Section -->
+<section class="green-info">
+  <p><strong>4,000+ people</strong> booked from <strong>Dharapuram</strong><br>
+  on BlueBus last month</p>
+  <img src="famly.png" alt="Family Illustration">
+</section>
+
+<!-- ===== Offers for You Section ===== -->
+<section class="offers-section">
+  <h2>Offers for you</h2>
+
+  <div class="offer-filters">
+    <button class="filter active">All</button>
+    <button class="filter">Bus</button>
+    <button class="filter">Train</button>
+  </div>
+
+  <div class="offer-cards">
+    <!-- Offer 1 -->
+    <div class="offer-card orange"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 300 on bus tickets</h3>
+      <p>Valid till 26 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> FESTIVE300
+      </div>
+      <img src="red-bus.png.png" alt="Offer Image" class="offer-img">
+    </div></a>
+
+    <!-- Offer 2 -->
+    <div class="offer-card pink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 500 on bus tickets</h3>
+      <p>Valid till 31 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> RED500
+      </div>
+      <img src="busss.webp" alt="Offer Image" class="offer-img">
+    </div></a>
+
+    <!-- Offer 3 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 250 on bus tickets</h3>
+      <p>Valid till 31 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> FIRST
+      </div>
+      <img src="bluebuss.webp" alt="Bus" class="offer-img">
+    </div></a>
+
+    <!-- Offer 4 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 300 in AP, Telangana routes</h3>
+      <p>Valid till 31 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> SUPERHIT
+      </div>
+      <img src="single_bus-removebg-preview.png" alt="Bus" class="offer-img">
+    </div></a>
+    <!-- Offer 5 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 500 in Axis bank Credit Card </h3>
+      <p>Valid till 31 Dec</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> SUPERHIT
+      </div>
+      <img src="Axis-Photoroom.png" alt="Bus" class="offer-img">
+    </div></a>
+    <!-- Offer 6 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 100 on Bus</h3>
+      <p>Valid till 31 Dec</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> SUPERHIT
+      </div>
+      <img src="offerbus.png" alt="Bus" class="offer-img">
+    </div></a>
+    <!-- Offer 6 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 50 on Bus</h3>
+      <p>Valid till 31 Dec</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> WELCOME50
+      </div>
+      <img src="off.png" alt="Bus" class="offer-img">
+    </div></a>
+    <!-- Offer 7 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>ZERO Convenince FEE</h3>
+      <p>Valid till 31 Dec</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> NOFEE
+      </div>
+      <img src="piggy.png" alt="Bus" class="offer-img">
+    </div></a>
+  </div>
+</section>
+
+<!-- ===== Government Buses Section ===== -->
+<section class="govt-buses">
+  <h2>Government Buses</h2>
+
+  <div class="bus-cards">
+    <!-- Card 1 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="aspsrtc-Photoroom.png" alt="APSRTC Logo">
+      <h3>APSRTC <span class="rating">★ 3.85</span></h3>
+      <p>1539 services including Garuda, Garuda Plus and more</p>
+      <p class="partner">Official booking partner of APSRTC</p>
+      <p class="refund">Get instant refund with UPI payments</p>
+    </div></a>
+
+    <!-- Card 2 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="kerala.png" alt="Kerala RTC Logo">
+      <h3>KERALA RTC <span class="rating">★ 3.85</span></h3>
+      <p>940 services including Swift, AC Multiaxle and more</p>
+      <p class="partner">Official booking partner of KSRTC</p>
+      <p class="refund">Get instant refund with UPI payments</p>
+    </div></a>
+
+    <!-- Card 3 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="telugana2.png" alt="TGSRTC Logo">
+      <h3>TGSRTC <span class="rating">★ 3.71</span></h3>
+      <p>1450 services including Garuda Plus, Rajdhani and more</p>
+      <p class="partner">Official booking partner of TGSRTC</p>
+      <p class="refund">24×7 customer service (Call or chat)</p>
+    </div></a>
+
+    <!-- Card 4 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="KTCL.png" alt="KTCL Logo">
+      <h3>KTCL <span class="rating">★ 3.83</span></h3>
+      <p>80 services including Volvo Bus, AC & Non-AC Bus</p>
+      <p class="partner">Official booking partner of KTCL</p>
+      <p class="refund">24×7 customer service (Call or chat)</p>
+    </div></a>
+    <!-- Card 5 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="rtstc.png" alt="RSRTC Logo">
+      <h3>RSRTC<span class="rating">★ 4.50</span></h3>
+      <p>80 services including Volvo Bus, AC & Non-AC Bus</p>
+      <p class="partner">Official booking partner of RSRTC</p>
+      <p class="refund">24×7 customer service (Call or chat)</p>
+    </div></a>
+    <!-- Card 5 -->
+    <div class="bus-card"><a href="Gbus.html">
+      <img src="South_Bengal_State.png" alt="SBSTC Logo">
+      <h3>SBSTC <span class="rating">★ 3.98</span></h3>
+      <p>80 services including Volvo Bus, AC & Non-AC Bus</p>
+      <p class="partner">Official booking partner of SBSTC</p>
+      <p class="refund">24×7 customer service (Call or chat)</p>
+    </div></a>
+  </div>
+</section>
+
+
+<!-- ===== What's New Section ===== -->
+<section class="whats-new">
+  <h2>What's new</h2>
+  <div class="new-cards">
+    <div class="new-card maroon">
+      <h3>Free Cancellation</h3>
+      <p>Get 100% refund on cancellation</p>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="new-card white">
+      <h3>Introducing Bus timetable</h3>
+      <p>Get local bus timings between cities in your state</p>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="new-card blue">
+      <h3>FlexiTicket</h3>
+      <p>Get amazing benefits on Date Change & Cancellation</p>
+      <a href="#">Know more →</a>
+    </div>
+
+    <div class="new-card cream">
+      <h3>Assurance Program</h3>
+      <p>Insure your trip against cancellations and accidents!</p>
+      <a href="#">Know more →</a>
+    </div>
+  </div>
+</section>
+<!-- Account Sidebar -->
+<div class="account-sidebar" id="accountSidebar">
+  <div class="sidebar-content">
+    <div class="sidebar-header">
+      <h3>Account</h3>
+      <span class="close-sidebar" id="closeSidebar">&times;</span>
+    </div>
+
+    <div class="sidebar-body">
+      <h2>Log in to manage your bookings</h2>
+      <button class="login-btn" id="loginSidebarBtn">Log in</button>
+      <p>Don’t have an account? <a href="#">Sign up</a></p>
+
+      <hr>
+
+      <h3>My details</h3>
+      <ul>
+        <li><i class="fa-solid fa-ticket"></i> Bookings</li>
+        <li><i class="fa-solid fa-user"></i> Personal information</li>
+      </ul>
+
+      <hr>
+
+      <h3>Payments</h3>
+      <p><i class="fa-solid fa-wallet"></i> BlueBus Wallet</p>
+    </div>
+  </div>
+</div>
+<!-- Booking for Women Popup -->
+<div id="womenPopup" class="popup-overlay">
+  <div class="popup-box">
+    <h2>Booking for Women</h2>
+    <p>Exclusive features for women travellers</p>
+
+    <div class="popup-grid">
+      <div class="popup-item">
+        <i class="fa-solid fa-tag"></i>
+        <p>Exclusive deals</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-users"></i>
+        <p>Women group discounts</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-shield-heart"></i>
+        <p>Safe travel guarantee</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-bus"></i>
+        <p>Women-only seats</p>
+      </div>
+    </div>
+
+    <button id="closePopup">Got it</button>
+  </div>
+</div>
+<!-- ===== Testimonials Section Start ===== -->
+<section class="section">
+  <h2>Testimonials</h2>
+  <p class="subtitle">Hear from our satisfied customers in their own words</p>
+
+  <div class="testimonials">
+    <div class="card">
+      <p>Clean Buses. Courteous Staff</p>
+      <strong>Sriharan</strong>
+      <p>BlueBus customer since 2017</p>
+    </div>
+
+    <div class="card">
+      <p>Perfect Ride. Best bus ever..</p>
+      <strong>Bensha Bennet</strong>
+      <p>BlueBus customer since 2019</p>
+    </div>
+
+    <div class="card">
+      <p>Clean Buses. Great Experience.</p>
+      <strong>Karthik Moorty</strong>
+      <p>BlueBus customer since 2017</p>
+    </div>
+  </div>
+
+  <h2 style="margin-top: 60px;">Get the redBus App</h2>
+  <div class="app-section">
+    <img src="https://img.icons8.com/color/96/000000/google-play.png" alt="Play Store">
+    <div class="app-text">
+      <h3>Rated 4.6 on Play Store</h3>
+      <p>Download for exciting offers!</p>
+    </div>
+    <button class="download-btn">Download app</button>
+  </div>
+</section>
+<!-- ===== About BlueBus Section ===== -->
+<section class="about-section">
+  <h2>BlueBus: India's Leading Online Bus Booking and Train Ticket Booking Platform</h2>
+  <p>
+    BlueBus is India’s leading bus and train ticket booking platform for over 18 years and trusted by millions of satisfied users.
+    It offers a seamless online ticket booking experience for millions of people.
+  </p>
+  <p>
+    With 5200+ bus operators and 730000+ routes on BlueBus, you can easily find buses to your destination.
+    You can check the best price with exclusive discounts and offers when booking train or bus tickets.
+  </p>
+
+  <h3>Why Choose BlueBus for Bus Booking?</h3>
+  <p>Below are some of the reasons why you should choose BlueBus for booking bus tickets.</p>
+
+  <ul>
+    <li><strong>Free Cancellation</strong> - Cancel bus tickets without paying cancellation charges.</li>
+    <li><strong>Flexi Ticket</strong> - Select a Flexi ticket to modify your travel date at least 8 hours before departure.</li>
+    <li><strong>Earn Rewards</strong> - Refer your friend and get ₹100 in your BlueBus wallet after they complete their first trip.</li>
+    <li><strong>Booking for Women</strong> - Access exclusive deals for women travellers, view number of women on your bus, enjoy priority helplines, and find women-preferred buses.</li>
+    <li><strong>Primo Services</strong> - Select top-rated bus operators that offer timely and customer-friendly premium services.</li>
+    <li><strong>24×7 Customer Support</strong> - Receive round-the-clock customer service for any assistance related to bookings.</li>
+    <li><strong>Instant Refund</strong> - Get an instant refund for cancellation or booking-related issues.</li>
+    <li><strong>Live Bus Tracking</strong> - Track your bus in real time and plan your journey efficiently.</li>
+  </ul>
+
+  <h3>Why Choose BlueRail for Train Ticket Booking?</h3>
+  <ul>
+    <li><strong>Authorized IRCTC Partner</strong> - Book train tickets safely through BlueRail, an IRCTC authorized partner.</li>
+    <li><strong>PNR Status Updates</strong> - Get instant updates on your PNR and coach position.</li>
+    <li><strong>Seat Availability</strong> - Check live seat availability and fare for all trains across India.</li>
+    <li><strong>Instant Confirmation</strong> - Receive confirmed train tickets instantly with secure payment options.</li>
+  </ul>
+</section>
+<!-- ✅ renamed from .offers -->
+    <section class="exclusive-section">
+      <h2>Exclusive Offers on BlueBus</h2>
+      <p>BlueBus provides exclusive offers and deals on bus and train ticket booking for travellers. Additionally, you can also get festive offers on apps or specific to bus operators. Apply the coupon code mentioned to avail discounts.</p>
+
+      <h3>Bus Booking BlueDeals on BlueBus</h3>
+      <p>Don’t miss out on these incredible offers. Book your bus tickets now and travel with convenience and affordability. Hurry, grab the best deals before they’re gone!</p>
+
+      <div class="exclusive-card">
+        <div class="exclusive-info">
+          <img src="https://cdn-icons-png.flaticon.com/512/2991/2991108.png" alt="Deal icon">
+          <div>
+            <h4>Unlock Unbeatable Exclusive BlueDeals! <span>20% OFF</span></h4>
+            <p>6301 Deals · 2628 Bus Operators · 1027272 Routes</p>
+          </div>
+        </div>
+        <button class="exclusive-btn">Book now</button>
+      </div>
+    </section>
+
+    <!-- ✅ renamed from .faqs -->
+    <section class="exclusive-faqs">
+      <h2>FAQs related to Bus Tickets Booking</h2>
+
+      <div class="faq-tabs">
+        <button class="faq-tab active" data-tab="general">General</button>
+        <button class="faq-tab" data-tab="ticket">Ticket-related</button>
+        <button class="faq-tab" data-tab="payment">Payment</button>
+        <button class="faq-tab" data-tab="refund">Cancellation & Refund</button>
+      </div>
+
+      <div class="faq-content" id="general">
+        <details>
+          <summary>Can I track the location of my booked bus online?</summary>
+          <p>Yes, you can track your bus in real-time after booking using the BlueBus app or website.</p>
+        </details>
+        <details>
+          <summary>What are the advantages of bus ticket booking with BlueBus?</summary>
+          <p>BlueBus offers easy booking, exclusive discounts, 24/7 support, and multiple payment options.</p>
+        </details>
+        <details>
+          <summary>Why book bus tickets online on BlueBus?</summary>
+          <p>Because it’s simple, secure, and saves you time with instant confirmation and cashback deals!</p>
+        </details>
+      </div>
+    </section>
+    <!-- ===== More FAQs Section ===== -->
+<section class="exclusive-faqs-more">
+  <details>
+    <summary>Do I need to create an account on BlueBus to book bus tickets?</summary>
+    <p>No, you can book bus tickets as a guest user. However, creating an account helps you manage bookings easily.</p>
+  </details>
+
+  <details>
+    <summary>Does bus booking online cost me more?</summary>
+    <p>No, online booking charges are minimal and often covered by discounts and cashback offers.</p>
+  </details>
+
+  <details>
+    <summary>How can I get the discounts on bus booking?</summary>
+    <p>You can apply promo codes during checkout or use BlueDeals to get automatic discounts.</p>
+  </details>
+
+  <details>
+    <summary>What's new in bus booking on BlueBus?</summary>
+    <p>We’ve added live tracking, instant refunds, and enhanced route filtering for a smoother experience.</p>
+  </details>
+
+  <details>
+    <summary>Can I book a government bus ticket on BlueBus?</summary>
+    <p>Yes, you can book tickets for many government bus operators directly through BlueBus.</p>
+  </details>
+</section>
+
+<!-- ===== Footer Links Section ===== -->
+<footer class="footer-links">
+  <div class="footer-group">
+    <h4>Popular Bus Routes</h4>
+    <ul>
+      <li><a href="#">Chennai → Bangalore</a></li>
+      <li><a href="#">Hyderabad → Vijayawada</a></li>
+      <li><a href="#">Mumbai → Pune</a></li>
+      <li><a href="#">Delhi → Jaipur</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-group">
+    <h4>Popular Cities</h4>
+    <ul>
+      <li><a href="#">Chennai</a></li>
+      <li><a href="#">Hyderabad</a></li>
+      <li><a href="#">Bangalore</a></li>
+      <li><a href="#">Mumbai</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-group">
+    <h4>Popular Bus Operators</h4>
+    <ul>
+      <li><a href="#">KPN Travels</a></li>
+      <li><a href="#">Parveen Travels</a></li>
+      <li><a href="#">SRM Travels</a></li>
+      <li><a href="#">Orange Tours</a></li>
+    </ul>
+  </div>
+</footer>
+<!-- ===== redBus Style Footer Section ===== -->
+<footer class="redbus-footer">
+  <div class="footer-columns">
+    <div class="footer-col">
+      <h4>About BlueBus</h4>
+      <ul>
+        <li><a href="#">Contact us</a></li>
+        <li><a href="#">Sitemap</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="#">T&C</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Bus operator registration</a></li>
+        <li><a href="#">Agent registration</a></li>
+        <li><a href="#">Insurance partner</a></li>
+        <li><a href="#">User agreement</a></li>
+        <li><a href="#">Primo Bus</a></li>
+        <li><a href="#">Bus Timetable</a></li>
+        <li><a href="#">Report Security Issues</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Global Sites</h4>
+      <ul>
+        <li><a href="#">India</a></li>
+        <li><a href="#">Singapore</a></li>
+        <li><a href="#">Malaysia</a></li>
+        <li><a href="#">Indonesia</a></li>
+        <li><a href="#">Peru</a></li>
+        <li><a href="#">Colombia</a></li>
+        <li><a href="#">Cambodia</a></li>
+        <li><a href="#">Vietnam</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Partners</h4>
+      <ul>
+        <li><a href="#">Goibibo Bus</a></li>
+        <li><a href="#">Goibibo Hotels</a></li>
+        <li><a href="#">Makemytrip Hotels</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-logo">
+      <img src="finalbg.png" alt="BlueBus Logo">
+      <p>BlueBus is the world’s largest online bus ticket booking service trusted by over 56+ million happy customers globally. BlueBus offers bus ticket booking through its website, iOS and Android mobile apps for all major routes.</p>
+    </div>
+
+    <p class="copyright">© 2025 BlueBus India Pvt Ltd. All rights reserved</p>
+
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+<!-- Login Popup -->
+<div id="loginPopup" class="login-popup">
+  <div class="popup-box">
+    <span id="closeLogin" class="close-btn">&times;</span>
+    
+    <h2>Login to get exciting offers</h2>
+
+    <label>Mobile Number</label>
+    <input type="text" placeholder="Enter mobile number">
+
+    <div class="captcha-box">
+      <input type="checkbox" id="robotCheck">
+      <label for="robotCheck">I'm not a robot</label>
+    </div>
+
+    <button class="otp-btn">Generate OTP</button>
+
+    <div class="separator">or</div>
+
+    <button class="google-login">
+      <img src="google.png" width="18">
+      Sign in with Google
+    </button>
+
+    <p class="tnc">By logging in, I agree to Terms & Privacy Policy</p>
+  </div>
+</div>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+
+</body>
+</html>

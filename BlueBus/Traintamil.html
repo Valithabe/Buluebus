@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ப்ளூபஸ் - ஆன்லைன் பேருந்து மற்றும் ரயில் முன்பதிவு</title>
+  <link rel="stylesheet" href="train.css">
+  <link rel="icon" href="finalbg.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- வழிச் சிறப்பு -->
+  <header class="navbar">
+    <div class="left-section">
+      <div class="logo">
+        <img src="finalbg.png" alt="ப்ளூபஸ் லோகோ">
+      </div>
+
+      <nav class="nav-links">
+        <a href="Index.html">
+          <img src="bus-removebg-preview.png" alt="பேருந்து ஐகான்">
+          பேருந்து டிக்கெட்
+        </a>
+        <a href="Train.html">
+          <img src="train-removebg-preview.png" alt="ரயில் ஐகான்">
+          ரயில் டிக்கெட்
+        </a>
+      </nav>
+    </div>
+
+    <div class="menu">
+      <a href="booking.html"><i class="fa-solid fa-ticket"></i> முன்பதிவுகள்</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> உதவி</a>
+      <a href="#"><i class="fa-solid fa-user"></i> கணக்கு</a>
+
+      <div class="dropdown">
+        <button class="dropbtn"><i class="fa-solid fa-globe"></i> மொழி ▾</button>
+        <div class="dropdown-content">
+          <a href="Index.html" onclick="changeLanguage('en')">ஆங்கிலம்</a>
+          <a href="tamil.html" onclick="changeLanguage('ta')">தமிழ்</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ஹீரோ பகுதி -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>ரயில் டிக்கெட் முன்பதிவு</h1>
+      <p>IRCTC அங்கீகரிக்கப்பட்ட பங்குதாரர்</p>
+
+      <div class="search-box">
+        <select>
+          <option value="">புறப்படும் நகரம்</option>
+          <option>சென்னை</option>
+          <option>பெங்களூரு</option>
+          <option>ஹைதராபாத்</option>
+          <option>மும்பை</option>
+        </select>
+
+        <select>
+          <option value="">செல்லும் நகரம்</option>
+          <option>சென்னை</option>
+          <option>பெங்களூரு</option>
+          <option>ஹைதராபாத்</option>
+          <option>மும்பை</option>
+        </select>
+
+        <input type="date">
+
+        <div class="women-booking">
+          <i class="fa-solid fa-shield"></i>
+          <span class="label-text">இலவச ரத்துசெய்தல்</span>
+          <label class="switch">
+            <input type="checkbox" id="womenOnly">
+            <span class="slider"></span>
+          </label>
+          <a href="#" class="know-more">₹0 ரத்துசெய்தல் கட்டணம்</a>
+        </div>
+        <button>தேடு</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ரயில் விரைவுப்பட்டைகள் -->
+  <section class="rail-icons">
+    <div class="icon-card">
+      <i class="fa-solid fa-ticket-simple"></i>
+      <p>PNR நிலை பார்க்க</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-train"></i>
+      <p>நேரடி ரயில் நிலை</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-utensils"></i>
+      <p>உணவு ஆர்டர்</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-headset"></i>
+      <p>ரயில் உதவி</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-fingerprint"></i>
+      <p>ஆதார் இணை</p>
+    </div>
+  </section>
+
+  <!-- அறிவிப்புகள் -->
+  <section class="announcement">
+    <h2>அறிவிப்புகள்</h2>
+    <div class="announce-box">
+      <img src="link.jfif" alt="IRCTC லோகோ" />
+      <div>
+        <p><strong>டட்கல் முன்பதிவுக்காக IRCTC ஐடிக்கு ஆதார் இணைக்கவும்</strong></p>
+        <a href="#">இப்போது இணைக்க கிளிக் செய்யவும்</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ஏன் ப்ளூ ரெயில் -->
+  <section class="why-redrail">
+    <h2>ஏன் BlueRail மூலம் முன்பதிவு?</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h4>BlueRail உறுதி</h4>
+        <p>வெயிட்டிங் பட்டியலில் இருந்தும் உறுதிப்படுத்தப்பட்ட டிக்கெட்</p>
+      </div>
+
+      <div class="feature-card">
+        <h4>மாற்று பயணம்</h4>
+        <p>வெயிட்டிங் டிக்கெட் உறுதிப்படுத்தப்படாவிட்டால் 3 மடங்கு பணம் திரும்ப</p>
+      </div>
+
+      <div class="feature-card">
+        <h4>இணைப்புப் ரயில்கள்</h4>
+        <p>இணைப்புப் பயண விருப்பம் கிடைக்கும்</p>
+      </div>
+    </div>
+    <button class="view-btn">அனைத்தையும் பார்க்க</button>
+  </section>
+
+  <!-- பண்டிகை முன்பதிவு -->
+  <section class="bus-festival">
+    <div class="festival-header">
+      <img src="single_bus-removebg-preview.png" alt="bus Icon" class="train-icon">
+      <div>
+        <h2>பண்டிகைகளுக்கான ரயில் முன்பதிவு</h2>
+        <p>உறுதிப்படுத்தப்பட்ட டிக்கெட்டுக்காக இப்போது முன்பதிவு செய்யுங்கள்</p>
+      </div>
+    </div>
+
+    <div class="festival-box">
+      <p>₹100 தள்ளுபடி பெற <strong class="green">FESTIVE</strong> குறியீட்டைப் பயன்படுத்தவும்</p>
+
+      <div class="month-select">
+        <div class="month-card dec active">
+          <h4>டிச</h4>
+          <p>கிறிஸ்துமஸ் தினம்</p>
+        </div>
+        <div class="month-card jan">
+          <h4>ஜன</h4>
+          <p>புத்தாண்டு</p>
+        </div>
+      </div>
+
+      <button class="book-now"><i class="fa-solid fa-train"></i> ரயில் முன்பதிவு செய்ய</button>
+      <p class="partner">அங்கீகரிக்கப்பட்ட IRCTC பங்குதாரர்</p>
+    </div>
+  </section>
+
+  <!-- பச்சை தகவல் -->
+  <section class="green-info">
+    <p><strong>4,000+ பேர்</strong> <strong>தாராபுரம்</strong> இலிருந்து ப்ளூரெயிலில் கடந்த மாதம் முன்பதிவு செய்தனர்</p>
+    <img src="famly.png" alt="குடும்ப படிமம்">
+  </section>
+
+  <!-- சலுகைகள் -->
+  <section class="offers-section">
+    <h2>உங்களுக்கான சலுகைகள்</h2>
+
+    <div class="offer-filters">
+      <button class="filter active">அனைத்தும்</button>
+      <button class="filter">பேருந்து</button>
+      <button class="filter">ரயில்</button>
+    </div>
+
+    <div class="offer-cards">
+      <div class="offer-card orange">
+        <span class="offer-type">பேருந்து</span>
+        <h3>பேருந்து டிக்கெட்டில் ரூ.300 வரை சேமிக்க</h3>
+        <p>அக்டோபர் 26 வரை செல்லுபடியாகும்</p>
+        <div class="offer-tag">
+          <i class="fa-solid fa-ticket"></i> FESTIVE300
+        </div>
+        <img src="piggy.png" alt="Offer Image" class="offer-img">
+      </div>
+
+      <div class="offer-card pink">
+        <span class="offer-type">பேருந்து</span>
+        <h3>பேருந்து டிக்கெட்டில் ரூ.500 வரை சேமிக்க</h3>
+        <p>அக்டோபர் 31 வரை செல்லுபடியாகும்</p>
+        <div class="offer-tag">
+          <i class="fa-solid fa-ticket"></i> RED500
+        </div>
+        <img src="piggy.png" alt="Offer Image" class="offer-img">
+      </div>
+
+      <div class="offer-card lightpink">
+        <span class="offer-type">பேருந்து</span>
+        <h3>பேருந்து டிக்கெட்டில் ரூ.250 வரை சேமிக்க</h3>
+        <p>அக்டோபர் 31 வரை செல்லுபடியாகும்</p>
+        <div class="offer-tag">
+          <i class="fa-solid fa-ticket"></i> FIRST
+        </div>
+        <img src="piggy.png" alt="Bus" class="offer-img">
+      </div>
+    </div>
+  </section>
+   <section class="videos-section">
+  <h2>வீடியோக்கள்</h2>
+
+  <div class="videos-container">
+    <!-- Video Card 1 -->
+    <div class="video-card">
+      <img src="vedio.jfif" alt="IRCTC ரயில் டிக்கெட் பதிவு செய்வது எப்படி">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>IRCTC ரயில் டிக்கெட் பதிவு செய்வது எப்படி</p>
+    </div>
+
+    <!-- Video Card 2 -->
+    <div class="video-card">
+      <img src="vidio2.jfif" alt="ரயில் டிக்கெட் ரத்து செய்வது எப்படி">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>ரயில் டிக்கெட் ரத்து செய்வது எப்படி</p>
+    </div>
+
+    <!-- Video Card 3 -->
+    <div class="video-card">
+      <img src="vidio3.jpg" alt="நேரடி ரயில் கண்காணிப்பு">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>நேரடி ரயில் கண்காணிப்பு</p>
+    </div>
+  </div>
+</section>
+
+  <!-- பிரபல ரயில் பாதைகள் -->
+  <section class="train-routes">
+  <h2>BlueRail இல் சிறந்த ரயில் டிக்கெட் வழித்தடங்கள்</h2>
+
+  <div class="route-list">
+    <div class="route-item">
+      <span>MAS (சென்னை) முதல் SBC (பெங்களூரு)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>SBC (பெங்களூரு) முதல் MAS (சென்னை)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>CSMT (மும்பை) முதல் PUNE (புனே)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>PUNE (புனே) முதல் CSMT (மும்பை)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>MAS (சென்னை) முதல் CBE (கோயம்புத்தூர்)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>CBE (கோயம்புத்தூர்) முதல் MAS (சென்னை)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>MYS (மைசூர்) முதல் SBC (பெங்களூரு)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+
+    <div class="route-item">
+      <span>MAS (சென்னை) முதல் MDU (மதுரை)</span>
+      <button class="search-btn">ரயிலை தேடு</button>
+    </div>
+  </div>
+</section>
+
+  <section class="step" id="step1">
+  <h2>படி 1: BlueRail இணையதளம் திறந்து பயண தேதியைத் தேர்ந்தெடுக்கவும்</h2>
+  <p>BlueRail இணையதளம் அல்லது செயலியைத் திறக்கவும். உங்கள் புறப்படும் மற்றும் சென்றடையும் நிலையங்களைத் தேர்ந்தெடுத்து, பயண தேதியை தெரிவுசெய்க.</p>
+</section>
+
+<section class="step" id="step2">
+  <h2>படி 2: வகையைத் தேர்ந்தெடுத்து கிடைக்கும் ரயில்களைப் பார்வையிடவும்</h2>
+  <p>நீங்கள் தேர்ந்தெடுத்த வழித்தடத்திற்கான கிடைக்கும் ரயில்களைப் பார்வையிடுங்கள். ஸ்லீப்பர், 3AC, 2AC போன்ற வகைகளில் இருந்து தேர்ந்தெடுக்கலாம்.</p>
+</section>
+
+<section class="step" id="step3">
+  <h2>படி 3: IRCTC பயனர் ஐடி மற்றும் பயணிகளின் விவரங்களை உள்ளிடவும்</h2>
+  <p>உங்கள் IRCTC பயனர் ஐடி (தேவைப்பட்டால்) உள்ளிடவும். பின்னர் பயணிகளின் பெயர், வயது, பாலினம், படுக்கை விருப்பம் போன்ற விவரங்களை நிரப்பவும்.</p>
+</section>
+
+<section class="step" id="step4">
+  <h2>படி 4: கட்டண முறையைத் தேர்ந்தெடுக்கவும்</h2>
+  <p>உங்களுக்கு விருப்பமான கட்டண முறையைத் தேர்ந்தெடுக்கவும் — டெபிட் கார்டு, கிரெடிட் கார்டு, UPI அல்லது நெட் பேங்கிங் — பின்னர் கட்டணத்தைச் செலுத்தவும்.</p>
+</section>
+
+<section class="step" id="step5">
+  <h2>படி 5: IRCTC கடவுச்சொல்லை உள்ளிட்டு முன்பதிவை உறுதிப்படுத்தவும்</h2>
+  <p>கட்டணம் வெற்றிகரமாக முடிந்ததும், (தேவைப்பட்டால்) உங்கள் IRCTC கடவுச்சொல்லை உள்ளிட்டு முன்பதிவை உறுதிப்படுத்தவும். உடனடியாக உங்கள் டிக்கெட் கிடைக்கும்.</p>
+</section>
+
+ <!-- ஏன் BlueRail ஐ தேர்ந்தெடுக்க வேண்டும் -->
+<section class="step" id="why-choose">
+  <h2>ஆன்லைனில் ரயில் முன்பதிவுக்கு ஏன் BlueRail ஐ தேர்ந்தெடுக்க வேண்டும்?</h2>
+  <p>
+    BlueRail மூலம் எளிமையான மற்றும் பாதுகாப்பான ரயில் முன்பதிவு அனுபவத்தைப் பெறுங்கள்.
+    பயணிகள் ஏன் BlueRail ஐ விரும்பி தேர்ந்தெடுக்கிறார்கள் என்பதை அறிய சில காரணங்கள் இங்கே:
+  </p>
+  <ul>
+    <li><strong>IRCTC இன் அங்கீகரிக்கப்பட்ட கூட்டாளர்</strong> — BlueRail உண்மையான மற்றும் சரிபார்க்கப்பட்ட ரயில் முன்பதிவு தகவலை வழங்குகிறது. PNR நிலையைச் சரிபார்க்கவும், ரயில் இயக்க நிலையைத் தெரிந்துகொள்ளவும், இருக்கை கிடைப்பதை எளிதாக பார்க்கவும்.</li>
+    <li><strong>மாற்று பயண விருப்பம்</strong> — உங்கள் வைக்கப்பட்ட டிக்கெட் உறுதி செய்யப்படவில்லை என்றால், ரயில் அல்லது பேருந்து மூலம் மாற்று பயண விருப்பத்தைப் பெறலாம், இதனால் உங்கள் பயணம் இடையூறு இல்லாமல் தொடரலாம்.</li>
+    <li><strong>ரத்து செய்தால் பணம் திருப்பி</strong> — BlueRail விரைவான பணம் திருப்பி வழங்குவதை உறுதி செய்கிறது. பெரும்பாலான UPI அல்லது ஆன்லைன் கட்டண முன்பதிவுகளுக்கு உடனடியாக பணம் திருப்பி வழங்கப்படும்.</li>
+    <li><strong>24×7 வாடிக்கையாளர் சேவை</strong> — எங்கள் வாடிக்கையாளர் சேவை அணி நாள் முழுவதும் உங்களுக்கு உதவ தயாராக உள்ளது — முன்பதிவுகள், ரத்துசெய்தல் மற்றும் ரயில் தகவல்கள் குறித்த கேள்விகளுக்கு உதவி பெறலாம்.</li>
+    <li><strong>மிகச்சிறந்த தள்ளுபடிகள்</strong> — BlueRail வழியாக டிக்கெட் முன்பதிவு செய்யும்ப
+<!-- ரயில் டிக்கெட் முன்பதிவு நேரங்கள் -->
+<section class="step" id="booking-timings">
+  <h2>BlueRail ரயில் டிக்கெட் முன்பதிவு நேரங்கள்</h2>
+  <p>ரயில் டிக்கெட் முன்பதிவு நேரம் டிக்கெட் வகை மற்றும் பயண வகையைப் பொறுத்தது. இதோ ஒரு சுருக்கமான வழிகாட்டி:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ரயில் டிக்கெட் வகை</th>
+        <th>ஆன்லைன் முன்பதிவு நேரம்</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>பொது & டாட்கால் அல்லாத டிக்கெட்டுகள்</td>
+        <td>இரவு 12:20 – இரவு 11:45 (ஞாயிறு உட்பட அனைத்து 7 நாட்களிலும்)</td>
+      </tr>
+      <tr>
+        <td>டாட்கால் டிக்கெட்டுகள்</td>
+        <td>
+          ஏசி வகைகள்: காலை 10:00 – காலை 11:00<br>
+          ஏசி அல்லாத வகைகள்: காலை 11:00 – மதியம் 12:00<br>
+          (ஞாயிறு உட்பட அனைத்து 7 நாட்களிலும்)
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<!-- டிக்கெட் ரத்துசெய்தல் -->
+<section class="step" id="ticket-cancellation">
+  <h2>BlueRail டிக்கெட் முன்பதிவு ரத்துசெய்தல்</h2>
+  <p>
+    நீங்கள் BlueRail அல்லது IRCTC வழியாக ஆன்லைனில் ரயில் டிக்கெட் முன்பதிவு செய்திருந்தால், சார்ட் தயாரிக்கும் முன் எளிதாக உங்கள் முன்பதிவை ரத்து செய்யலாம். 
+    பொருந்தக்கூடிய கட்டணங்கள் கழித்துப் பிறகு பணம் தானாகவே திருப்பி வழங்கப்படும்.
+  </p>
+
+  <h3>BlueRail இல் ஆன்லைனில் ரயில் டிக்கெட் ரத்து செய்வது எப்படி?</h3>
+  <ol>
+    <li><strong>படி 1:</strong> BlueRail இணையதளம் அல்லது செயலியைத் திறக்கவும்.</li>
+    <li><strong>படி 2:</strong> <em>என் முன்பதிவுகள்</em> (My Bookings) பகுதியில் சென்று ரத்து செய்ய வேண்டிய டிக்கெட்டைத் தேர்ந்தெடுக்கவும்.</li>
+    <li><strong>படி 3:</strong> <em>டிக்கெட்டை ரத்து செய்</em> (Cancel Ticket) என்பதைக் கிளிக் செய்து உங்கள் கோரிக்கையை உறுதிப்படுத்தவும்.</li>
+    <li><strong>படி 4:</strong> IRCTC ரத்துச்செய்தல் விதிகளின்படி பணம் திருப்பி வழங்கப்படும்.</li>
+  </ol>
+</section>
+
+<!-- IRCTC ரத்துச்செய்தல் கட்டணங்கள் -->
+<section class="step" id="cancellation-charges">
+  <h2>BlueRail ரயில் டிக்கெட் ரத்துச்செய்தல் கட்டணங்கள்</h2>
+  <p>தேர்ந்தெடுக்கப்பட்ட ரயில்களுக்கு இலவச ரத்துச்செய்தல் விருப்பத்தைப் பயன்படுத்தி ரத்துச்செய்தல் கட்டணங்களில் சேமிக்கலாம்.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>நியமிக்கப்பட்ட புறப்படும் நேரத்திற்கு முன் இருக்கும் நேரம்</th>
+        <th>ரயில் டிக்கெட் ரத்துச்செய்தல் கட்டணங்கள் (ஒரு பயணிக்கு)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>48 மணி நேரத்திற்கும் அதிகம்</td>
+        <td>
+          ஏசி முதல் வகுப்பு / நிர்வாக வகுப்பு – ₹240 + GST<br>
+          ஏசி 2-டயர் / முதல் வகுப்பு – ₹200 + GST<br>
+          ஏசி 3-டயர் / நாற்காலி வகுப்பு / 3-டயர் எகானமி – ₹180 + GST<br>
+          ஸ்லீப்பர் வகுப்பு – ₹120 + GST<br>
+          இரண்டாம் வகுப்பு – ₹60 + GST
+        </td>
+      </tr>
+      <tr>
+        <td>12 மணி நேரம் முதல் 48 மணி நேரம் வரை</td>
+        <td>டிக்கெட் கட்டணத்தின் 25% (குறைந்தபட்ச கட்டணங்கள் பொருந்தும்) + GST</td>
+      </tr>
+      <tr>
+        <td>4 மணி நேரம் முதல் 12 மணி நேரம் வரை</td>
+        <td>டிக்கெட் கட்டணத்தின் 50% (குறைந்தபட்ச கட்டணங்கள் பொருந்தும்) + GST</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+  <!-- BlueRail பற்றி -->
+<section class="step" id="about">
+  <h2>BlueRail பற்றி</h2>
+  <p>
+    BlueRail (முன்னாள் IRCTC கூட்டாளர்) என்பது இந்தியா முழுவதும் பயணிகளுக்காக பாதுகாப்பான, வேகமான, மற்றும் வெளிப்படையான ரயில் டிக்கெட் முன்பதிவு சேவைகளை வழங்கும் அங்கீகரிக்கப்பட்ட தளம் ஆகும். 
+    ரயில் டிக்கெட் முன்பதிவை எளிமைப்படுத்தும் நோக்குடன் உருவாக்கப்பட்ட BlueRail, IRCTC உடன் இணைந்து ஆன்லைன் டிக்கெட் முன்பதிவு, உணவுப்பரிமாறல் சேவைகள் மற்றும் சுற்றுலா தொகுப்புகளையும் வழங்குகிறது.
+  </p>
+  <p>
+    நாடு முழுவதும் கோடிக்கணக்கான பயணிகள் தினமும் BlueRail ஐ நம்புகின்றனர் — PNR நிலை, இருக்கை கிடைக்கும் நிலை, நேரடி ரயில் நிலை மற்றும் பல தகவல்களைச் சரிபார்க்க. 
+    ரயில் டிக்கெட்டுகளுக்கு அப்பாற்பட்டும், BlueRail ரயிலில் உணவு பரிமாறல் மற்றும் பிற பயண தொடர்பான சேவைகளையும் வழங்குகிறது.
+  </p>
+</section>
+
+<!-- பல்வேறு ஒதுக்கீடுகள் -->
+<section class="step" id="quotas">
+  <h2>ரயில் டிக்கெட் முன்பதிவுக்கான பல்வேறு ஒதுக்கீடுகள்</h2>
+  <ul>
+    <li><strong>பொது ஒதுக்கீடு:</strong> புறப்படும் தேதிக்கு 120 நாட்களுக்கு முன்பே கிடைக்கும் இயல்பான முன்பதிவு விருப்பம்.</li>
+    <li><strong>டாட்கால் ஒதுக்கீடு:</strong> திடீர் பயணங்களுக்கு; பயணத்துக்கு ஒரு நாள் முன் திறக்கப்படும்.</li>
+    <li><strong>ப்ரீமியம் டாட்கால்:</strong> அதிக கட்டணம், அவசர பயணங்களுக்கு முன்னுரிமை முன்பதிவு.</li>
+    <li><strong>பெண்கள் ஒதுக்கீடு:</strong> பெண்களுக்கான ஒதுக்கீடு; 120 நாட்களுக்கு முன்பே கிடைக்கும்.</li>
+    <li><strong>கீழ் படுக்கை ஒதுக்கீடு:</strong> மூத்த குடிமக்கள், கர்ப்பிணிப் பெண்கள் மற்றும் மாற்றுத் திறனாளி பயணிகளுக்கான ஒதுக்கீடு.</li>
+    <li><strong>சுற்றுலா ஒதுக்கீடு:</strong> இந்தியாவுக்கு வருகை தரும் வெளிநாட்டு சுற்றுலா பயணிகளுக்கானது.</li>
+    <li><strong>பாதுகாப்பு / பணிப் பயண ஒதுக்கீடு:</strong> பணியில் ஈடுபடும் அதிகாரிகளுக்கானது.</li>
+  </ul>
+</section>
+
+<!-- டாட்கால் முன்பதிவு -->
+<section class="step" id="tatkal-booking">
+  <h2>ஆன்லைனில் டாட்கால் ரயில் டிக்கெட்டுகள் முன்பதிவு செய்வது எப்படி?</h2>
+  <p>
+    டாட்கால் முன்பதிவு சாளரம் பயணத்துக்கு ஒரு நாள் முன்பே திறக்கப்படும். உறுதி செய்யப்பட்ட இருக்கைகளைப் பெற, நேரத்திற்கு முன் உள்நுழைய உறுதி செய்யவும்.
+  </p>
+  <ol>
+    <li><strong>படி 1:</strong> உங்கள் பயணத்திற்கு ஒரு நாள் முன் BlueRail இணையதளம் அல்லது செயலியைத் திறக்கவும்.</li>
+    <li><strong>படி 2:</strong> புறப்படும் மற்றும் சென்றடையும் இட விவரங்களை உள்ளிடவும்.</li>
+    <li><strong>படி 3:</strong> <em>டாட்கால்</em> ஒதுக்கீட்டைத் தேர்ந்தெடுத்து ரயில்களைத் தேடவும்.</li>
+    <li><strong>படி 4:</strong> பயணிகள் விவரங்களை நிரப்பி கட்டணத்தைச் செலுத்தவும்.</li>
+    <li><strong>படி 5:</strong> உங்கள் உறுதி செய்யப்பட்ட டிக்கெட்டை உடனடியாகப் பதிவிறக்கிக் கொள்ளவும்.</li>
+  </ol>
+</section>
+<!-- அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQs) -->
+<section class="step" id="faqs">
+  <h2>ரயில் டிக்கெட் முன்பதிவு குறித்த அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+  <div class="faq">
+    <details>
+      <summary>BlueRail இல் எந்தவெல்லாம் கட்டண முறைகள் கிடைக்கின்றன?</summary>
+      <p>UPI, கிரெடிட் / டெபிட் கார்டுகள், நெட் பேங்கிங் மற்றும் வாலெட்டுகள் ஆகியவை பாதுகாப்பான கட்டணங்களுக்காக ஆதரிக்கப்படுகின்றன.</p>
+    </details>
+    <details>
+      <summary>நான் முன்கூட்டியே ரயில் டிக்கெட்டுகளை முன்பதிவு செய்ய வேண்டுமா?</summary>
+      <p>ஆம், முன்பதிவு செய்தால் உறுதி செய்யப்பட்ட இருக்கைகளைப் பெறலாம், குறிப்பாக பருவகாலங்களில் இது மிகவும் உதவும்.</p>
+    </details>
+    <details>
+      <summary>பயணத்திற்குப் பிறகு டிக்கெட்டை ரத்துசெய்ய முடியுமா?</summary>
+      <p>இல்லை, ரயில் புறப்பட்ட பிறகு டிக்கெட்டை ரத்துசெய்ய முடியாது.</p>
+    </details>
+    <details>
+      <summary>மொபைல் மூலம் டிக்கெட்டை காட்ட முடியுமா?</summary>
+      <p>ஆம், செல்லுபடியாகும் அடையாள அட்டையுடன் மொபைலில் காட்டப்படும் e-ticket பயணத்திற்குப் பொருந்தும்.</p>
+    </details>
+  </div>
+</section>
+
+<!-- சிறப்பு செய்தி ஊடகங்கள் -->
+<section class="step" id="featured">
+  <h2>BlueRail இடம்பெற்ற ஊடகங்கள்</h2>
+  <div class="partners">
+    <img src="hindu.png" alt="தி இந்து">
+    <img src="toi.png" alt="டைம்ஸ் ஆஃப் இந்தியா">
+    <img src="Business.png" alt="பிசினஸ் டுடே">
+    <img src="ndtv.png" alt="NDTV">
+    <img src="india-today.png" alt="இந்தியா டுடே">
+  </div>
+</section>
+
+<!-- அடிக்குறிப்பு பகுதி -->
+<footer class="step footer-section">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>BlueRail பற்றி</h3>
+      <ul>
+        <li><a href="#">எங்களை பற்றி</a></li>
+        <li><a href="#">தொடர்பு கொள்ள</a></li>
+        <li><a href="#">வேலை வாய்ப்புகள்</a></li>
+        <li><a href="#">மதிப்புகள்</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>தகவல்</h3>
+      <ul>
+        <li><a href="#">விதிமுறைகள் & நிபந்தனைகள்</a></li>
+        <li><a href="#">தனியுரிமைக் கொள்கை</a></li>
+        <li><a href="#">அடிக்கடி கேட்கப்படும் கேள்விகள்</a></li>
+        <li><a href="#">வலைப்பதிவு</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>எங்கள் கூட்டாளர்கள்</h3>
+      <ul>
+        <li><a href="#">Goibibo பஸ்</a></li>
+        <li><a href="#">Goibibo ஹோட்டல்கள்</a></li>
+        <li><a href="#">MakeMyTrip ஹோட்டல்கள்</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-logo">
+      <img src="finalbg.png" alt="BlueRail லோகோ">
+      <p>
+        BlueRail இந்தியாவின் நம்பகமான ஆன்லைன் ரயில் டிக்கெட் முன்பதிவு சேவையாகும், 
+        கோடிக்கணக்கான மகிழ்ச்சியான பயணிகளுடன். 
+        முக்கியமான எல்லா பாதைகளுக்கும் எங்கள் இணையதளம் அல்லது மொபைல் ஆப் மூலம் ரயில் டிக்கெட்டுகளை முன்பதிவு செய்யலாம்.
+      </p>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="copyright">
+    <p>© 2025 BlueRail Pvt Ltd. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+  </div>
+</footer>
+
+  <!-- பக்க பட்டி (Side Menu) -->
+  <div class="account-sidebar" id="accountSidebar">
+  <div class="sidebar-content">
+    <div class="sidebar-header">
+      <h3>கணக்கு</h3>
+      <span class="close-sidebar" id="closeSidebar">&times;</span>
+    </div>
+
+    <div class="sidebar-body">
+      <h2>உங்கள் முன்பதிவுகளை நிர்வகிக்க உள்நுழைக</h2>
+      <button class="login-btn">உள்நுழை</button>
+      <p>உங்களுக்கு கணக்கு இல்லையா? <a href="#">பதிவு செய்க</a></p>
+
+      <hr>
+
+      <h3>என் விவரங்கள்</h3>
+      <ul>
+        <li><i class="fa-solid fa-ticket"></i> முன்பதிவுகள்</li>
+        <li><i class="fa-solid fa-user"></i> தனிப்பட்ட தகவல்கள்</li>
+      </ul>
+
+      <hr>
+
+      <h3>கட்டணங்கள்</h3>
+      <p><i class="fa-solid fa-wallet"></i> ப்ளூபஸ் பணப்பை</p>
+    </div>
+  </div>
+</div>
+
+  <!-- Link JS -->
+<script src="script.js"></script>
+</body>
+</html>
+
+

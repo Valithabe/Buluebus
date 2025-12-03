@@ -1,0 +1,197 @@
+body { 
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e8f0ff;
+}
+
+.help-container {
+  display: flex;
+  min-height: 100vh;
+  flex-wrap: wrap;
+}
+
+/* Left Section */
+.help-left {
+  width: 35%;
+  min-width: 300px;
+  background: white;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.help-left h2 {
+  font-size: 24px;
+  color: #003399;
+}
+
+.help-card {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.help-card img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+.login-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background-color: #0056cc;
+}
+
+.faq-slider {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.faq-slider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.faq-card {
+  min-width: 150px;
+  background: #f4f6ff;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.faq-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FAQ Buttons */
+.faq-buttons {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.faq-btn {
+  background-color: #e6f0ff;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.faq-btn:hover {
+  background-color: #c9ddff;
+}
+
+/* Other Topics */
+.other-topics {
+  margin-top: 25px;
+}
+
+.browse-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #eef5ff;
+  border-radius: 12px;
+  padding: 12px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.browse-btn:hover {
+  background: #d9e6ff;
+}
+
+/* Right Section */
+.help-right {
+  flex: 1;
+  min-width: 300px;
+  background: linear-gradient(180deg, #3b85da, #318ff3);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.help-right h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.person-img {
+  width: 270px;
+  max-width: 90%;
+  margin-bottom: 20px;
+}
+
+.help-right h2 {
+  font-size: 22px;
+  font-weight: normal;
+}
+
+/* =========================
+        RESPONSIVE
+========================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .help-left {
+    width: 45%;
+  }
+
+  .help-right h1 {
+    font-size: 32px;
+  }
+
+  .person-img {
+    width: 230px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .help-container {
+    flex-direction: column;
+  }
+
+  .help-left {
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+  }
+
+  .help-right {
+    width: 100%;
+    padding: 40px 20px;
+  }
+
+  .help-right h1 {
+    font-size: 28px;
+  }
+
+  .help-right h2 {
+    font-size: 18px;
+  }
+
+  .person-img {
+    width: 200px;
+  }
+}

@@ -1,0 +1,249 @@
+/* ---------- Base & Reset ---------- */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: #f5f8ff;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+/* ---------- Variables ---------- */
+:root{
+  --max-width: 1100px;
+  --accent: #007bff;
+  --muted: #6b7280;
+  --card-bg: #fff;
+  --page-pad: 16px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: var(--accent);
+  color: #fff;
+  padding: 14px var(--page-pad);
+  font-size: 18px;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* ---------- Header ---------- */
+.header-area {
+  background: linear-gradient(135deg, #007bff 0%, #004a99 100%);
+  color: #fff;
+  padding: 28px var(--page-pad);
+}
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+.header-area h1 { margin: 0; font-size: 32px; }
+.lead { margin: 6px 0 0 0; color: #e9f1ff; }
+
+/* Search box (responsive grid) */
+.search-box {
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  align-items: center;
+  max-width: var(--max-width);
+}
+.search-box input[type="text"],
+.search-box input[type="date"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  width: 100%;
+}
+.search-box button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.search-box button:hover { background: #005bbb; }
+
+/* ---------- Page wrapper ---------- */
+.page {
+  max-width: var(--max-width);
+  margin: 28px auto;
+  padding: 0 var(--page-pad);
+}
+
+/* ---------- Routes ---------- */
+.routes-container h2 {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+}
+.route-card {
+  background: var(--card-bg);
+  border: 1px solid #e6e6e6;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.route-left { flex: 1 1 auto; }
+.route-right { width: 140px; text-align: right; flex-shrink: 0; }
+.route-title { font-size: 18px; color: #003366; font-weight: 700; }
+.route-meta { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.price { font-weight: 800; color: var(--accent); margin-bottom: 8px; }
+.book-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 2px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+.book-btn:hover { background: var(--accent); color: #fff; }
+
+/* ---------- Offers ---------- */
+.offers-section { margin-top: 16px; padding: 12px 0; }
+.offers-section h2 { margin: 0 0 12px; font-size: 22px; }
+
+/* filter */
+.offer-filters { display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.filter {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #f4f4f4;
+  border: 1px solid #e6e6e6;
+  cursor: pointer;
+  font-weight: 600;
+}
+.filter.active { background: #000; color: #fff; }
+
+/* offer cards - horizontal scroll on small */
+.offer-cards {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scroll-behavior: smooth;
+}
+.offer-card {
+  min-width: 260px;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(12,37,75,0.06);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.offer-card .offer-type { display: inline-block; padding: 4px 10px; border-radius: 8px; font-weight: 700; margin-bottom: 8px; }
+.offer-card h3 { margin: 6px 0 6px; font-size: 16px; }
+.offer-card p { margin: 0 0 10px; color: var(--muted); }
+.offer-card .offer-tag { display: inline-flex; gap: 8px; align-items: center; padding: 6px 12px; border-radius: 20px; border: 1px solid #e6e6e6; font-weight: 700; color: var(--accent); margin-top: 6px; }
+.offer-card img { position: absolute; right: 12px; bottom: 12px; width: 88px; height: auto; }
+
+/* offer colors */
+.offer-card.orange { background: linear-gradient(135deg,#fff1e0,#ffe8d4); }
+.offer-card.pink { background: #ffe5ec; }
+.offer-card.lightpink { background: #ffe8eb; }
+
+/* ---------- Icons ---------- */
+.rail-icons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 26px 0;
+}
+.icon-card {
+  width: 140px;
+  height: 110px;
+  background: #fff;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(12,37,75,0.06);
+}
+.icon-card i { font-size: 26px; color: var(--accent); }
+
+/* ---------- Banner ---------- */
+.banner-wrap { display: flex; justify-content: center; margin: 18px 0 28px; }
+.banner { width: 100%; max-width: 820px; border-radius: 8px; overflow: hidden; box-shadow: 0 8px 24px rgba(12,37,75,0.06); }
+.banner img { width: 100%; height: auto; display: block; object-fit: cover; }
+
+/* ---------- APSRTC content ---------- */
+.apsrtc-section { max-width: 900px; margin: 30px auto; padding: 0 6px; }
+.apsrtc-section h2 { font-size: 26px; margin-bottom: 8px; }
+.apsrtc-section p, .apsrtc-section li { font-size: 16px; color: #333; }
+.route-table, .bus-type-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+.route-table th, .bus-type-table th { background: #f4f4f4; padding: 10px; border: 1px solid #ddd; text-align: left; font-weight: 700; }
+.route-table td, .bus-type-table td { padding: 10px; border: 1px solid #ddd; }
+
+/* ---------- Reviews, images, faq ---------- */
+.reviews-container { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; }
+.review-card { min-width: 220px; background: #fff; padding: 12px; border-radius: 8px; border: 1px solid #eee; }
+
+.bus-images-grid { display: flex; gap: 12px; flex-wrap: wrap; }
+.bus-images-grid img { width: calc(33.333% - 8px); border-radius: 8px; }
+
+/* FAQ */
+.faq-item { border: 1px solid #e6e6e6; border-radius: 8px; margin-bottom: 10px; overflow: hidden; background: #fff; }
+.faq-question { width: 100%; padding: 14px; cursor: pointer; border: none; background: #fff; text-align: left; font-size: 16px; position: relative; }
+.faq-question::after { content: '+'; position: absolute; right: 14px; font-size: 20px; }
+.faq-item.active .faq-question::after { content: '-'; }
+.faq-answer { display: none; padding: 0 14px 14px; color: #444; }
+
+/* ---------- Footer ---------- */
+.footer { background: #002c77; color: #fff; padding: 36px 12px; }
+.footer-top { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-about { flex: 1 1 280px; }
+.footer-col { flex: 1 1 180px; }
+.footer-col a { color: #cbd8ff; text-decoration: none; }
+
+/* ---------- Responsive breakpoints ---------- */
+/* Tablet */
+@media (max-width: 900px) {
+  .search-box { grid-template-columns: repeat(2, 1fr); }
+  .route-right { width: 130px; }
+  .offer-card { min-width: 240px; }
+  .bus-images-grid img { width: calc(50% - 8px); }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header-area h1 { font-size: 22px; }
+  .search-box { grid-template-columns: 1fr; }
+  .search-box input, .search-box button { width: 100%; }
+  .route-card { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .route-right { width: 100%; text-align: left; display: flex; justify-content: space-between; align-items: center; }
+  .offer-cards { padding-left: 6px; padding-right: 6px; }
+  .offer-card img { display: none; } /* optional: hide images to save space */
+  .bus-images-grid img { width: 100%; }
+  .rail-icons { gap: 10px; }
+  .icon-card { width: 120px; height: 100px; }
+  .footer-top { flex-direction: column; }
+}
+
+/* Tiny phones */
+@media (max-width: 380px) {
+  .route-title { font-size: 16px; }
+  .header-area { padding: 20px 12px; }
+  .navbar { font-size: 16px; }
+}

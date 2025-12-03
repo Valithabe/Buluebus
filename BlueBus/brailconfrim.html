@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueRail - Ticket Confirmation</title>
+<link rel="stylesheet" href="brailconfrim.css">
+<link rel="icon" href="finalbg.png">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="logo">BlueRail</div>
+  <div class="page-title">Ticket Confirmation</div>
+</header>
+
+<div class="container">
+
+  <!-- LEFT : Passenger Form -->
+  <section class="passenger-box">
+    <h2>Passenger Details</h2>
+
+    <form>
+      <label>Passenger Name</label>
+      <input type="text" placeholder="Enter Full Name" required>
+
+      <label>Age</label>
+      <input type="number" placeholder="Age" required>
+
+      <label>Gender</label>
+      <select>
+        <option>Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Berth Preference</label>
+      <select>
+        <option>No Preference</option>
+        <option>Upper</option>
+        <option>Lower</option>
+        <option>Middle</option>
+        <option>Side Lower</option>
+      </select>
+
+      <label>Mobile Number</label>
+      <input type="tel" placeholder="Enter Mobile Number" required>
+
+      <button type="submit" class="pay-btn" onclick="paySuccess()">Proceed to Payment</button>
+    </form>
+  </section>
+
+  <!-- RIGHT : Trip Summary -->
+  <aside class="summary-box">
+    <h2>Trip Summary</h2>
+
+    <p><b>Train</b>: 12138 Punjab Mail</p>
+    <p><b>Journey Date</b>: 04 Dec, 2025</p>
+    <p><b>Boarding</b>: NDLS - New Delhi</p>
+    <p><b>Destination</b>: KYN - Kalyan Jn</p>
+    <p><b>Class</b>: 2A</p>
+    <p><b>Status</b>: RLWL 6</p>
+
+    <hr>
+
+    <p><b>Ticket Fare</b> : ₹2790</p>
+    <p><b>Service Charge</b> : ₹20</p>
+    <p><b>Total Payable</b> : <span class="price">₹2810</span></p>
+  </aside>
+
+</div>
+<script>
+  function paySuccess(){
+  window.location.href = "payment.html";  // go to confirmation
+}
+</script>
+
+</body>
+</html>

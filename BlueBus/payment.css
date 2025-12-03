@@ -1,0 +1,31 @@
+body { margin: 0; background: #f5f8ff; font-family: Arial; }
+
+.nav {
+  background: #005ce6; color: white; padding: 15px 25px;
+  display: flex; justify-content: space-between; font-size: 22px;
+}
+
+.container { display: flex; gap: 20px; padding: 20px; }
+
+.payment-box, .summary-box {
+  background: white; padding: 25px;
+  border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.payment-box { flex: 1; }
+.summary-box { width: 300px; font-size: 18px; }
+
+.pay-option, .confirm {
+  width: 100%; padding: 14px; margin-top: 15px;
+  border-radius: 10px; border: none; cursor: pointer;
+  font-size: 18px; background: #e6ecff;
+}
+
+.pay-option:hover { background: #cddcff; }
+
+.confirm {
+  background: #ff0040; color: white; font-weight: bold;
+}
+.confirm:hover { background: #cc0033; }
+
+.price { font-size: 22px; color: #ff0040; font-weight: bold; }

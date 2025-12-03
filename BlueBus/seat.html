@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="seat.css">
+  <link rel="icon" href="finalbg.png">
+</head>
+<body>
+
+<h2>Select Your Seats</h2>
+
+<div class="container">
+
+  <div class="seats-section">
+    <h3>Upper</h3>
+    <div class="seat-grid">
+      <div class="seat" onclick="toggleSeat(this)">₹1469</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1469</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1469</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1469</div>
+      <!-- continue -->
+    </div>
+
+    <h3>Lower</h3>
+    <div class="seat-grid">
+      <div class="seat" onclick="toggleSeat(this)">₹1569</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1569</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1569</div>
+      <div class="seat" onclick="toggleSeat(this)">₹1569</div>
+    </div>
+  </div>
+
+  <div class="boarding-section">
+    <h3>Boarding Points</h3>
+    <ul>
+      <li>VIT Chennai — 19:30</li>
+      <li>Pudupakkam — 19:35</li>
+      <li>Kelambakkam — 19:45</li>
+      <li>Padur — 19:47</li>
+    </ul>
+
+    <button onclick="confirmBooking()">Proceed to Book</button>
+  </div>
+
+</div>
+
+<p id="result"></p>
+
+<script src="seat.js"></script>
+</body>
+</html>

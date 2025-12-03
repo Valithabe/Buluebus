@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueRail - Payment</title>
+<link rel="stylesheet" href="payment.css">
+<link rel="icon" href="finalbg.png">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="logo">BlueRail</div>
+  <div class="page-title">Payment</div>
+</header>
+
+<div class="container">
+
+  <section class="payment-box">
+    <h2>Select Payment Method</h2>
+
+    <button class="pay-option" onclick="paySuccess()">UPI / QR</button>
+    <button class="pay-option" onclick="paySuccess()">Debit / Credit Card</button>
+    <button class="pay-option" onclick="paySuccess()">Net Banking</button>
+    <button class="pay-option" onclick="paySuccess()">Wallet / Others</button>
+  </section>
+
+  <aside class="summary-box">
+    <h2>Fare Details</h2>
+
+    <p><b>Base Fare</b>: ₹2790</p>
+    <p><b>Service Fee</b>: ₹20</p>
+    <p><b>Total Payable</b>: <span class="price">₹2810</span></p>
+
+    <button class="confirm" onclick="paySuccess()">Confirm & Pay</button>
+  </aside>
+
+</div>
+
+<script>
+function paySuccess(){
+  window.location.href = "success.html";  // go to confirmation
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Confirmation</title>
+  <link rel="icon" href="finalbg.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #eef4ff;
+      padding-top: 60px;
+    }
+    .box {
+      background: white;
+      display: inline-block;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2 { color: green; }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>🎟 Ticket Booked Successfully!</h2>
+  <p id="seatInfo"></p>
+  <p id="amountInfo"></p>
+</div>
+
+<script>
+  const seats = localStorage.getItem("seats");
+  const amount = localStorage.getItem("amount");
+
+  document.getElementById("seatInfo").innerText = "Selected Seats: " + seats;
+  document.getElementById("amountInfo").innerText = "Total Amount: ₹" + amount;
+</script>
+
+</body>
+</html>

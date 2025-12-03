@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings - BlueBus</title>
+  <link rel="stylesheet" href="booking.css">
+  <link rel="icon" href="blue icon 1.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="left-section">
+      <div class="logo">
+        <img src="blue icon 1.png" alt="BlueBus Logo">
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html" class="active">
+          <img src="bus-removebg-preview.png" alt="Bus Icon"> Bus Tickets
+        </a>
+        <a href="#">
+          <img src="train-removebg-preview.png" alt="Train Icon"> Train Tickets
+        </a>
+      </nav>
+    </div>
+
+    <div class="menu">
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+      <a href="#"><i class="fa-solid fa-language"></i> English</a>
+      <a href="#" onclick="openLoginPopup()">
+      <i class="fa-solid fa-user"></i> Account</a>
+
+    </div>
+  </header>
+
+  <!-- Login Message Box -->
+  <section class="login-box">
+    <p>Please login to view the profile details  
+      <a href="#" onclick="openLoginPopup()">
+      <i class="fa-solid fa-user"></i> Login</a>
+
+  
+      OR  
+      <a href="index.html" class="home-link">Go to home page</a>
+    </p>
+  </section>
+  <!-- Login Popup -->
+<div id="loginPopup" class="popup-overlay">
+  <div class="popup-box">
+      
+    <span class="close-btn" onclick="closeLoginPopup()">✖</span>
+
+    <h2>Unlock the Smarter Way to Travel</h2>
+
+    <p>Sign in to avail exciting discounts and offers!</p>
+
+    <input type="text" placeholder="Enter Mobile Number">
+    <button class="otp-btn">Generate OTP</button>
+
+    <div class="divider">OR</div>
+
+    <button class="google-btn">
+      <i class="fa-brands fa-google"></i> Sign in with Google
+    </button>
+  </div>
+</div>
+
+<!-- ====== FOOTER SECTION ====== -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left Info -->
+    <div class="footer-about">
+      <img src="blue icon 1.png" alt="BlueBus Logo" class="footer-logo">
+      <p>
+        BlueBus is the world's leading online bus ticket booking service trusted by over 
+        56+ million happy customers globally. BlueBus offers ticket booking through its 
+        website, iOS and Android mobile apps for all major routes.
+      </p>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="footer-links">
+
+      <div>
+        <h4>About BlueBus</h4>
+        <a href="#">About us</a>
+        <a href="#">Investor Relations</a>
+        <a href="#">Contact us</a>
+        <a href="#">BlueBus on mobile</a>
+        <a href="#">Sitemap</a>
+        <a href="#">Offers</a>
+        <a href="#">Careers</a>
+        <a href="#">Values</a>
+      </div>
+
+      <div>
+        <h4>Info</h4>
+        <a href="#">T&amp;C</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">FAQ</a>
+        <a href="#">Blog</a>
+        <a href="#">Bus operator registration</a>
+        <a href="#">Agent registration</a>
+        <a href="#">Insurance partner</a>
+        <a href="#">User agreement</a>
+        <a href="#">Primo Bus</a>
+        <a href="#">Bus Timetable</a>
+      </div>
+
+      <div>
+        <h4>Global Sites</h4>
+        <a href="#">India</a>
+        <a href="#">Singapore</a>
+        <a href="#">Malaysia</a>
+        <a href="#">Indonesia</a>
+        <a href="#">Peru</a>
+        <a href="#">Colombia</a>
+        <a href="#">Cambodia</a>
+        <a href="#">Vietnam</a>
+      </div>
+
+      <div>
+        <h4>Our Partners</h4>
+        <a href="#">Goibibo Bus</a>
+        <a href="#">Goibibo Hotels</a>
+        <a href="#">Makemytrip Hotels</a>
+      </div>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2025 BlueBus India Pvt Ltd. All rights reserved</p>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+<script src="booking.js"></script>
+
+</body>
+
+</html>

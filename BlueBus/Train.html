@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueBus - Online Bus & Train Booking</title>
+  <link rel="stylesheet" href="train.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="finalbg.png">
+
+  <!-- Font Awesome (optional for account/help icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="left-section">
+      <div class="logo">
+        <img src="finalbg.png" alt="BlueBus Logo">
+      </div>
+
+      <nav class="nav-links">
+        <a href="Index.html">
+          <img src="bus-removebg-preview.png" alt="Bus Icon">
+          Bus Tickets
+        </a>
+        <a href="Train.html">
+          <img src="train-removebg-preview.png" alt="Train Icon">
+          Train Tickets
+        </a>
+      </nav>
+    </div>
+
+        <div class="menu">
+      <a href="booking.html"><i class="fa-solid fa-ticket"></i> Bookings</a>
+      <a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a>
+      <a href="#"><i class="fa-solid fa-user"></i> Account</a>
+
+      <!-- 🌐 Language Dropdown -->
+      <div class="dropdown">
+        <button class="dropbtn"><i class="fa-solid fa-globe"></i> Language ▾</button>
+        <div class="dropdown-content">
+          <a href="Train.html" onclick="changeLanguage('en')">English</a>
+          <a href="Traintamil.html" onclick="changeLanguage('ta')">தமிழ்</a>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Banner Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Train Ticket Booking</h1>
+      <p>IRCTC Authorised Partner</p>
+
+      <div class="search-box">
+        <select>
+          <option value="">From City</option>
+          <option>Chennai</option>
+          <option>Bangalore</option>
+          <option>Hyderabad</option>
+          <option>Mumbai</option>
+        </select>
+
+        <select>
+          <option value="">To City</option>
+          <option>Chennai</option>
+          <option>Bangalore</option>
+          <option>Hyderabad</option>
+          <option>Mumbai</option>
+        </select>
+
+        <input type="date">
+        <!-- Booking for Women -->
+<div class="women-booking">
+  <i class="fa-solid fa-shield"></i>
+  <span class="label-text">Free Cancellation</span>
+  <label class="switch">
+    <input type="checkbox" id="womenOnly">
+    <span class="slider"></span>
+  </label>
+  <a href="#" class="know-more"> ₹0 cansulation fee</a>
+</div>
+        <a href="bluerail.html"><button>Search</button></a>
+      </div>
+      
+    </div>
+  </section>
+  <!-- ===== Header Buttons Section ===== -->
+  <section class="rail-icons">
+    <div class="icon-card">
+      <i class="fa-solid fa-ticket-simple"></i>
+      <p>Check PNR status</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-train"></i>
+      <p>Live train status</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-utensils"></i>
+      <p>Order Food</p>
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-headset"></i>
+      <p>Rail Madad</p>bu
+    </div>
+
+    <div class="icon-card">
+      <i class="fa-solid fa-fingerprint"></i>
+      <p>Link Aadhaar</p>
+    </div>
+  </section>
+
+  <!-- ===== Announcements Section ===== -->
+  <section class="announcement">
+    <h2>Announcements</h2>
+    <div class="announce-box">
+      <img src="link.jfif" alt="IRCTC Logo" />
+      <div>
+        <p><strong>Link Aadhaar with IRCTC ID for Tatkal Bookings</strong></p>
+        <a href="#">Click to link now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why Book With redRail Section ===== -->
+  <section class="why-redrail">
+    <h2>Why Book With blueRail</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h4>bluerail Confirm</h4>
+        <p>Confirm ticket on waitlisted trains</p>
+      </div>
+
+      <div class="feature-card">
+        <h4>Alternate Trip</h4>
+        <p>On waitlisted tickets or 3X refund</p>
+      </div>
+
+      <div class="feature-card">
+        <h4>Connecting Trains</h4>
+        <p>Connecting trains option available</p>
+      </div>
+    </div>
+    <button class="view-btn">View All</button>
+  </section>
+
+  <section class="bus-festival">
+  <div class="festival-header">
+    <img src="single_bus-removebg-preview.png" alt="bus Icon" class="train-icon">
+    <div>
+      <h2>Book train for festivals</h2>
+      <p>Book now to get confirmed ticket</p>
+    </div>
+  </div>
+
+  <div class="festival-box">
+  <p>Get ₹100 off using code <strong class="green">FESTIVE</strong></p>
+
+  <div class="month-select">
+    <div class="month-card dec active">
+      <h4>Dec</h4>
+      <p>Christmas Day</p>
+    </div>
+    <div class="month-card jan">
+      <h4>Jan</h4>
+      <p>New Year</p>
+    </div>
+  </div>
+
+  <button class="book-now"><i class="fa-solid fa-train"></i> Book Train now</button>
+  <p class="partner">Authorised IRCTC partner</p>
+</div>
+
+</section>
+
+<!-- Green Info Section -->
+<section class="green-info">
+  <p><strong>4,000+ people</strong> booked from <strong>Dharapuram</strong><br>
+  on Bluerail last month</p>
+  <img src="famly.png" alt="Family Illustration">
+</section>
+
+<!-- ===== Offers for You Section ===== -->
+<section class="offers-section">
+  <h2>Offers for you</h2>
+
+  <div class="offer-filters">
+    <button class="filter active">All</button>
+    <button class="filter">Bus</button>
+    <button class="filter">Train</button>
+  </div>
+
+  <div class="offer-cards">
+    <!-- Offer 1 -->
+    <div class="offer-card orange"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 300 on bus tickets</h3>
+      <p>Valid till 26 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> FESTIVE300
+      </div>
+      <img src="piggy.png" alt="Offer Image" class="offer-img">
+    </div></a>
+
+    <!-- Offer 2 -->
+    <div class="offer-card pink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 500 on bus tickets</h3>
+      <p>Valid till 31 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> RED500
+      </div>
+      <img src="piggy.png" alt="Offer Image" class="offer-img">
+    </div></a>
+
+    <!-- Offer 3 -->
+    <div class="offer-card lightpink"><a href="offer.html">
+      <span class="offer-type">Bus</span>
+      <h3>Save up to Rs 250 on bus tickets</h3>
+      <p>Valid till 31 Oct</p>
+      <div class="offer-tag">
+        <i class="fa-solid fa-ticket"></i> FIRST
+      </div>
+      <img src="piggy.png" alt="Bus" class="offer-img">
+    </div></a>
+
+    
+  </div>
+</section>
+<section class="videos-section">
+  <h2>Videos</h2>
+
+  <div class="videos-container">
+    <!-- Video Card 1 -->
+    <div class="video-card">
+      <img src="vedio.jfif" alt="How to book IRCTC train">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>How to book IRCTC train</p>
+    </div>
+
+    <!-- Video Card 2 -->
+    <div class="video-card">
+      <img src="vidio2.jfif" alt="How to cancel a train ticket">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>How to cancel a train ticket</p>
+    </div>
+
+    <!-- Video Card 3 -->
+    <div class="video-card">
+      <img src="vidio3.jpg" alt="Live Train Tracking">
+      <div class="video-overlay">
+        <i class="fa-solid fa-play"></i>
+      </div>
+      <p>Live Train Tracking</p>
+    </div>
+  </div>
+</section>
+<section class="train-routes">
+  <h2>Top Train Ticket Routes on blueRail</h2>
+
+  <div class="route-list">
+    <div class="route-item">
+      <span>MAS (Chennai) to SBC (Bangalore)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>SBC (Bangalore) to MAS (Chennai)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>CSMT (Mumbai) to PUNE (Pune)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>PUNE (Pune) to CSMT (Mumbai)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>MAS (Chennai) to CBE (Coimbatore)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>CBE (Coimbatore) to MAS (Chennai)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>MYS (Mysuru) to SBC (Bangalore)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+
+    <div class="route-item">
+      <span>MAS (Chennai) to MDU (Madurai)</span>
+      <button class="search-btn">Search Train</button>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="step1">
+      <h2>Step 1: Visit BlueRail and Choose Journey Date</h2>
+      <p>Open the BlueRail website or app. Select your departure and destination stations, then choose the date of your journey.</p>
+    </section>
+
+    <section class="step" id="step2">
+      <h2>Step 2: Select Class and Look for Available Trains</h2>
+      <p>Browse available trains for your selected route. You can choose from Sleeper, 3AC, 2AC, or other available classes.</p>
+    </section>
+
+    <section class="step" id="step3">
+      <h2>Step 3: Add IRCTC User ID and Passenger Information</h2>
+      <p>Enter your IRCTC User ID (if required) and fill in passenger details like name, age, gender, and berth preference.</p>
+    </section>
+
+    <section class="step" id="step4">
+      <h2>Step 4: Choose a Method of Payment</h2>
+      <p>Select your preferred payment method — Debit Card, Credit Card, UPI, or Net Banking — and proceed to payment.</p>
+    </section>
+
+    <section class="step" id="step5">
+      <h2>Step 5: Enter IRCTC Password to Confirm the Booking</h2>
+      <p>After successful payment, enter your IRCTC password (if prompted) to confirm the booking and receive your ticket instantly.</p>
+    </section>
+    <!-- Why Choose BlueRail -->
+<section class="step" id="why-choose">
+  <h2>Why Choose BlueRail for Train Booking Online?</h2>
+  <p>
+    Experience a user-friendly and secure train booking experience with BlueRail.
+    Here are a few reasons why BlueRail is the preferred choice for passengers:
+  </p>
+  <ul>
+    <li><strong>Authorised Partner of IRCTC</strong> — BlueRail provides authentic and verified train booking information. Check PNR status, track train running status, and seat availability effortlessly.</li>
+    <li><strong>Alternate Trip Option</strong> — If your waitlisted ticket doesn’t confirm, you can avail an alternate trip option for trains or buses to continue your journey smoothly.</li>
+    <li><strong>Refund for Cancellations</strong> — BlueRail ensures fast refunds for cancellations. Refunds are processed instantly for most bookings made through UPI or online payments.</li>
+    <li><strong>24×7 Customer Support</strong> — Our customer support team is available round the clock to help with queries related to bookings, cancellations, and train information.</li>
+    <li><strong>Attractive Discounts</strong> — Get exciting discounts and promotional offers regularly when booking tickets through BlueRail, helping you save more on every trip.</li>
+  </ul>
+</section>
+
+<!-- Check PNR Status -->
+<section class="step" id="pnr-status">
+  <h2>Check PNR Status of Your BlueRail Ticket</h2>
+  <p>Check the current status of your train ticket easily through BlueRail’s PNR service.</p>
+  <ol>
+    <li><strong>Step 1:</strong> Visit the BlueRail website or mobile app.</li>
+    <li><strong>Step 2:</strong> Select the <em>PNR Status</em> option.</li>
+    <li><strong>Step 3:</strong> Enter your 10-digit PNR number and click <em>Check Status</em>.</li>
+    <li><strong>Step 4:</strong> Your ticket status will appear instantly with details about confirmation and chart preparation.</li>
+  </ol>
+</section>
+
+<!-- Train Ticket Booking Timings -->
+<section class="step" id="booking-timings">
+  <h2>BlueRail Train Ticket Booking Timings</h2>
+  <p>Train booking timings depend on ticket type and travel class. Here’s a quick guide:</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Train Ticket Type</th>
+        <th>Online Booking Timings</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>General & Non-Tatkal Tickets</td>
+        <td>12:20 AM – 11:45 PM (All 7 days including Sundays)</td>
+      </tr>
+      <tr>
+        <td>Tatkal Tickets</td>
+        <td>
+          For AC Classes: 10:00 AM – 11:00 AM<br>
+          For Non-AC Classes: 11:00 AM – 12:00 PM<br>
+          (All 7 days including Sundays)
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Ticket Cancellation -->
+<section class="step" id="ticket-cancellation">
+  <h2>BlueRail Ticket Booking Cancellation</h2>
+  <p>
+    If you’ve booked a train ticket online via BlueRail or IRCTC, you can easily cancel your reservation before chart preparation. 
+    Refunds will be processed automatically after applicable deductions.
+  </p>
+
+  <h3>How to Cancel Train Ticket Online on BlueRail?</h3>
+  <ol>
+    <li><strong>Step 1:</strong> Open the BlueRail website or app.</li>
+    <li><strong>Step 2:</strong> Go to <em>My Bookings</em> and select the ticket you wish to cancel.</li>
+    <li><strong>Step 3:</strong> Click on <em>Cancel Ticket</em> and confirm your request.</li>
+    <li><strong>Step 4:</strong> Refunds will be processed as per IRCTC cancellation rules.</li>
+  </ol>
+</section>
+<!-- IRCTC Cancellation Charges -->
+<section class="step" id="cancellation-charges">
+  <h2>BlueRail Cancellation Charges on Train Ticket Booking</h2>
+  <p>You can opt for Free Cancellation on selected trains to save on cancellation fees.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Time Until Scheduled Departure</th>
+        <th>Train Ticket Cancellation Charges (Per Passenger)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>More than 48 hours</td>
+        <td>
+          AC First Class / Executive Class – ₹240 + GST<br>
+          AC 2-Tier / First Class – ₹200 + GST<br>
+          AC 3-Tier / Chair Car / 3-Tier Economy – ₹180 + GST<br>
+          Sleeper Class – ₹120 + GST<br>
+          Second Class – ₹60 + GST
+        </td>
+      </tr>
+      <tr>
+        <td>Between 12 to 48 hours</td>
+        <td>25% of ticket fare (minimum charges apply) + GST</td>
+      </tr>
+      <tr>
+        <td>Between 4 to 12 hours</td>
+        <td>50% of ticket fare (minimum charges apply) + GST</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- About BlueRail -->
+<section class="step" id="about">
+  <h2>About BlueRail</h2>
+  <p>
+    BlueRail (formerly IRCTC Partner) is an authorized train ticket booking platform providing safe, quick, and transparent services for passengers across India. 
+    Established with the aim to simplify railway ticketing, BlueRail offers online ticket booking, catering services, and tourism packages in collaboration with IRCTC.
+  </p>
+  <p>
+    Millions of passengers rely on BlueRail daily to check PNR status, seat availability, live train status, and more. 
+    Apart from train tickets, BlueRail also manages onboard catering and other travel-related services.
+  </p>
+</section>
+
+<!-- Different Quotas -->
+<section class="step" id="quotas">
+  <h2>Different Quotas for Train Ticket Booking</h2>
+  <ul>
+    <li><strong>General Quota:</strong> Default booking option available 120 days before departure.</li>
+    <li><strong>Tatkal Quota:</strong> For last-minute travel; opens one day before journey.</li>
+    <li><strong>Premium Tatkal:</strong> Higher fare, priority booking for urgent travel.</li>
+    <li><strong>Ladies Quota:</strong> For women passengers; available 120 days in advance.</li>
+    <li><strong>Lower Berth Quota:</strong> For senior citizens, pregnant women, and differently-abled passengers.</li>
+    <li><strong>Tourist Quota:</strong> For foreign travelers visiting India.</li>
+    <li><strong>Defence / Duty Pass:</strong> For officials traveling on duty.</li>
+  </ul>
+</section>
+
+<!-- Tatkal Booking -->
+<section class="step" id="tatkal-booking">
+  <h2>How to Book Tatkal Train Tickets Online?</h2>
+  <p>
+    The Tatkal booking window opens one day before the date of travel. Make sure you log in on time to secure confirmed seats.
+  </p>
+  <ol>
+    <li><strong>Step 1:</strong> Visit the BlueRail website or app a day before your journey.</li>
+    <li><strong>Step 2:</strong> Enter source and destination details.</li>
+    <li><strong>Step 3:</strong> Choose <em>Tatkal</em> quota and search trains.</li>
+    <li><strong>Step 4:</strong> Fill passenger details and complete payment.</li>
+    <li><strong>Step 5:</strong> Download your confirmed ticket instantly.</li>
+  </ol>
+</section>
+
+<!-- FAQs Section -->
+<section class="step" id="faqs">
+  <h2>FAQs about Train Ticket Booking</h2>
+  <div class="faq">
+    <details>
+      <summary>What are the different payment methods available on BlueRail?</summary>
+      <p>UPI, Credit/Debit Cards, Net Banking, and Wallets are supported for secure payments.</p>
+    </details>
+    <details>
+      <summary>Do I need to pre-book train tickets?</summary>
+      <p>Yes, early booking helps you get confirmed seats, especially during peak seasons.</p>
+    </details>
+    <details>
+      <summary>Can I cancel train tickets after departure?</summary>
+      <p>No, tickets cannot be cancelled after the train’s departure time.</p>
+    </details>
+    <details>
+      <summary>Can I show my train ticket on my phone?</summary>
+      <p>Yes, e-tickets shown on your mobile are valid for travel with proper ID proof.</p>
+    </details>
+  </div>
+</section>
+
+<!-- Featured Section -->
+<section class="step" id="featured">
+  <h2>BlueRail is Featured On</h2>
+  <div class="partners">
+    <img src="hindu.png" alt="The Hindu">
+    <img src="toi.png" alt="Times of India">
+    <img src="Business.png" alt="Business Today">
+    <img src="ndtv.png" alt="NDTV">
+    <img src="india-today.png" alt="India Today">
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="step" id="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>Railway Information</h3>
+      <ul>
+        <li>Major Trains</li>
+        <li>Major Routes</li>
+        <li>Train Stations</li>
+      </ul>
+    </div>
+    <div>
+      <h3>About BlueRail</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Our Partners</h3>
+      <ul>
+        <li><a href="#">Goibibo Bus</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2025 BlueRail. All rights reserved.</p>
+</footer>
+<!-- Footer Section -->
+<footer class="step footer-section">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h3>About BlueRail</h3>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Values</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Info</h3>
+      <ul>
+        <li><a href="#">T&amp;C</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Our Partners</h3>
+      <ul>
+        <li><a href="#">Goibibo Bus</a></li>
+        <li><a href="#">Goibibo Hotels</a></li>
+        <li><a href="#">MakeMyTrip Hotels</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-logo">
+      <img src="finalbg.png" alt="BlueRail Logo">
+      <p>
+        BlueRail is India’s trusted online train ticket booking service with millions of happy customers. 
+        Book train tickets through our website or mobile app for all major routes.
+      </p>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <div class="copyright">
+    <p>© 2025 BlueRail Pvt Ltd. All rights reserved.</p>
+  </div>
+</footer>
+<!-- Account Sidebar -->
+<div class="account-sidebar" id="accountSidebar">
+  <div class="sidebar-content">
+    <div class="sidebar-header">
+      <h3>Account</h3>
+      <span class="close-sidebar" id="closeSidebar">&times;</span>
+    </div>
+
+    <div class="sidebar-body">
+      <h2>Log in to manage your bookings</h2>
+      <button class="login-btn">Log in</button>
+      <p>Don’t have an account? <a href="#">Sign up</a></p>
+
+      <hr>
+
+      <h3>My details</h3>
+      <ul>
+        <li><i class="fa-solid fa-ticket"></i> Bookings</li>
+        <li><i class="fa-solid fa-user"></i> Personal information</li>
+      </ul>
+
+      <hr>
+
+      <h3>Payments</h3>
+      <p><i class="fa-solid fa-wallet"></i> BlueBus Wallet</p>
+    </div>
+  </div>
+</div>
+<!-- Booking for Women Popup -->
+<div id="womenPopup" class="popup-overlay">
+  <div class="popup-box">
+    <h2>Free Cancellation</h2>
+    <p>₹0 cansulationfee</p>
+
+    <div class="popup-grid">
+      <div class="popup-item">
+        <i class="fa-solid fa-train"></i>
+        <p>Check PNR Status</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-users"></i>
+        <p>Live Train Status</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-shield-heart"></i>
+        <p>Safe travel guarantee</p>
+      </div>
+      <div class="popup-item">
+        <i class="fa-solid fa-utensils"></i>
+        <p>Order Food</p>
+      </div>
+    </div>
+
+    <button id="closePopup">Got it</button>
+  </div>
+</div>
+
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+
+</body>
+</html>

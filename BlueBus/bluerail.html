@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueRail - Train Booking</title>
+<link rel="stylesheet" href="bluerail.css">
+<link rel="icon" href="finalbg.png">
+</head>
+
+<body>
+
+<!-- TOP NAV AREA -->
+<header class="top-bar">
+  <div class="logo">BlueRail</div>
+
+  <div class="search-area">
+    <div class="from">New Delhi - NDLS</div>
+    <div class="swap">⇆</div>
+    <div class="to">Kalyan Jn - KYN</div>
+    <div class="date">04 Dec, 2025</div>
+    <button class="search-btn">Search</button>
+  </div>
+</header>
+
+<div class="page-container">
+
+<!-- LEFT FILTERS -->
+<aside class="filters">
+  <h3>Filter Results</h3>
+  <label><input type="checkbox"> AC</label><br>
+  <label><input type="checkbox"> Tatkal</label><br>
+  <label><input type="checkbox"> Alternate Trips</label><br>
+
+  <h4>Ticket Class</h4>
+  <label><input type="checkbox"> Sleeper (SL)</label><br>
+  <label><input type="checkbox"> Third AC (3A)</label><br>
+  <label><input type="checkbox"> Second AC (2A)</label><br>
+  <label><input type="checkbox"> First AC (1A)</label><br>
+</aside>
+
+<!-- MAIN TRAIN RESULTS -->
+<section class="train-results">
+
+<!-- TRAIN 1 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>12138 Punjab Mail</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time">
+      <h2>05:10 AM</h2><p>NDLS • New Delhi</p>
+    </div>
+    <div class="duration">25h 02m</div>
+    <div class="time">
+      <h2>06:12 AM</h2><p>KYN • Kalyan Jn</p>
+    </div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">SL<br><b>₹775</b><br>PQWL 78</div>
+    <div class="ticket highlight" onclick="goToConfirm()">2A<br><b>₹2790</b><br>RLWL 6</div>
+    <div class="ticket">1A<br><b>₹4680</b><br>RLWL 1</div>
+  </div>
+</div>
+
+<!-- TRAIN 2 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>22950 Dee Bdts Sf Exp</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time">
+      <h2>04:15 PM</h2><p>Delhi S Rohilla</p>
+    </div>
+    <div class="duration">22h 55m</div>
+    <div class="time">
+      <h2>03:10 PM</h2><p>BDTS • Bandra Terminus</p>
+    </div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">3A<br><b>₹1620</b></div>
+    <div class="ticket">2A<br><b>₹2310</b></div>
+    <div class="ticket">3E<br><b>₹1940</b></div>
+  </div>
+</div>
+
+<!-- TRAIN 3 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>12618 Mangala Lakshadweep Exp</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time">
+      <h2>09:15 AM</h2><p>New Delhi</p>
+    </div>
+    <div class="duration">24h 48m</div>
+    <div class="time">
+      <h2>10:03 AM</h2><p>Kalyan Jn</p>
+    </div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">SL<br><b>₹860</b></div>
+    <div class="ticket">2A<br><b>₹2460</b></div>
+    <div class="ticket">1A<br><b>₹3780</b></div>
+  </div>
+</div>
+
+<!-- TRAIN 4 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>02186 Delhi LTT AC SF SPL</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time"><h2>03:50 PM</h2><p>NDLS</p></div>
+    <div class="duration">26h 05m</div>
+    <div class="time"><h2>05:55 PM</h2><p>Kalyan</p></div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">3A<br><b>₹2150</b></div>
+    <div class="ticket highlight">2A<br><b>₹2980</b></div>
+  </div>
+</div>
+
+<!-- TRAIN 5 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>01138 Delhi Mumbai Exp</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time"><h2>06:30 PM</h2><p>NDLS</p></div>
+    <div class="duration">23h 22m</div>
+    <div class="time"><h2>05:52 PM</h2><p>KYN</p></div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">SL<br><b>₹710</b></div>
+    <div class="ticket">3A<br><b>₹1610</b></div>
+  </div>
+</div>
+
+<!-- TRAIN 6 -->
+<div class="train-card">
+  <div class="t-header">
+    <h3>12952 Rajdhani Express</h3>
+    <span class="days">M T W T F S S</span>
+  </div>
+  <div class="t-details">
+    <div class="time"><h2>04:10 PM</h2><p>New Delhi</p></div>
+    <div class="duration">17h 05m</div>
+    <div class="time"><h2>09:15 AM</h2><p>Mumbai CSMT</p></div>
+    <button class="route-btn">View Route</button>
+  </div>
+  <div class="ticket-types">
+    <div class="ticket">2A<br><b>₹2690</b></div>
+    <div class="ticket highlight">1A<br><b>₹4120</b></div>
+  </div>
+</div>
+
+</section>
+</div>
+<script>
+function goToConfirm(){
+  window.location.href = "brailconfrim.html";
+}
+</script>
+
+</body>
+</html>
